@@ -214,7 +214,7 @@ AI：分析代码后，发现 3 个可优化点...
 
 ### API Key 配置
 
-参见 [[Quick Start#3-配置-ai-引擎推荐|快速开始 - 配置 AI 引擎]]
+参见 [[快速开始 - 配置 AI 引擎|Quick-Start#3-配置-ai-引擎推荐]]
 
 ### 历史记录管理
 
@@ -272,6 +272,6 @@ rm ai-history.json
 
 ## 📚 相关文档
 
-- [[API Reference#ai-助手-api|AI 助手 API 参考]]
-- [[Development Guide#ai-sdk-集成|开发指南 - AI SDK 集成]]
-- [[Architecture#4-ai-编程助手模块|架构文档 - AI 模块]]
+- [[AI 助手 API 参考|API-Reference#🤖-ai-助手-api]]
+- [[开发指南 - AI SDK 集成|Development-Guide#ai-sdk-集成]]
+- [[架构文档 - AI 模块|Architecture#4-ai-编程助手模块]]

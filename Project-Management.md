@@ -349,9 +349,9 @@ GET /api/projects/:name/activity?limit=50
 
 ## 📚 相关文档
 
-- [[API Reference#📋-todo-管理-api|Todo 管理 API]]
-- [[AI Features#1-ai-智能任务拆分|AI 智能任务拆分]]
-- [[Development Guide|开发指南]]
+- [[Todo 管理 API|API-Reference#📋-todo-管理-api]]
+- [[AI 智能任务拆分|AI-Features#1-ai-智能任务拆分]]
+- [[开发指南|Development-Guide]]
 
 ## 🚀 未来计划
 

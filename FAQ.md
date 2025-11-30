@@ -412,8 +412,8 @@ npm run dev
 **A**: 寻求帮助的途径：
 
 1. **查看文档**：
-   - [[Quick Start|快速开始]]
-   - [[Troubleshooting|故障排查]]
+   - [[快速开始|Quick-Start]]
+   - [[常见问题|FAQ]]（本页面）
 
 2. **GitHub Issues**：
    - [提交问题](https://github.com/ThendCN/CCMage/issues)
@@ -437,7 +437,7 @@ npm run dev
 
 3. **保持更新**
    - 定期检查更新
-   - 阅读 [[Changelog|更新日志]]
+   - 查看 [GitHub Releases](https://github.com/ThendCN/CCMage/releases)
 
 4. **测试环境**
    - 重要操作前测试
@@ -445,9 +445,9 @@ npm run dev
 
 ## 📚 相关文档
 
-- [[Troubleshooting|故障排查]]
-- [[Development Guide|开发指南]]
-- [[Architecture|系统架构]]
+- [[常见问题|FAQ]]（本页面）
+- [[开发指南|Development-Guide]]
+- [[系统架构|Architecture]]
 
 ---
 

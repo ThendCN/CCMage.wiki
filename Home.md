@@ -8,6 +8,21 @@
   多引擎 AI 编程助手 + 智能项目管理 + 任务拆分与协作
 </p>
 
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.2.1-orange?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square">
+  <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D16.0.0-brightgreen?style=flat-square">
+  <img alt="React" src="https://img.shields.io/badge/react-18.2.0-61dafb?style=flat-square&logo=react">
+  <img alt="AI" src="https://img.shields.io/badge/AI-Multi%20Engine-9b59b6?style=flat-square">
+</p>
+
+<p align="center">
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/ThendCN/CCMage?style=flat-square&logo=github">
+  <img alt="GitHub Forks" src="https://img.shields.io/github/forks/ThendCN/CCMage?style=flat-square&logo=github">
+  <img alt="GitHub Issues" src="https://img.shields.io/github/issues/ThendCN/CCMage?style=flat-square&logo=github">
+  <img alt="Last Commit" src="https://img.shields.io/github/last-commit/ThendCN/CCMage?style=flat-square&logo=github">
+</p>
+
 ---
 
 ## 🎯 CCMage 是什么？
@@ -45,24 +60,24 @@
 ## 📚 文档导航
 
 ### 入门指南
-- **[[Quick Start|快速开始]]** - 5 分钟上手 CCMage
-- **[[Installation|安装指南]]** - 详细的安装步骤
-- **[[Configuration|配置说明]]** - 项目配置文件说明
+- **[[快速开始|Quick-Start]]** - 5 分钟上手 CCMage
+- **[[AI 配置|Quick-Start#3-配置-ai-引擎推荐]]** - AI 引擎配置说明
+- **[[项目配置|Quick-Start#🎯-创建第一个项目]]** - 项目配置文件说明
 
 ### 核心功能
-- **[[AI Features|AI 功能详解]]** - 多引擎 AI 助手完整指南
-- **[[Project Management|项目管理]]** - Todo、里程碑、标签系统
-- **[[Process Management|进程管理]]** - 启动、停止、日志查看
+- **[[AI 功能详解|AI-Features]]** - 多引擎 AI 助手完整指南
+- **[[项目管理|Project-Management]]** - Todo、里程碑、标签系统
+- **[[进程管理|Quick-Start#🎨-开始使用]]** - 启动、停止、日志查看
 
 ### 开发文档
-- **[[Architecture|系统架构]]** - 完整的架构设计文档
-- **[[API Reference|API 参考]]** - RESTful API 完整文档
-- **[[Development Guide|开发指南]]** - 贡献代码指南
+- **[[系统架构|Architecture]]** - 完整的架构设计文档
+- **[[API 参考|API-Reference]]** - RESTful API 完整文档
+- **[[开发指南|Development-Guide]]** - 贡献代码指南
 
 ### 帮助与支持
-- **[[FAQ|常见问题]]** - 故障排查和解决方案
-- **[[Troubleshooting|故障排查]]** - 详细的问题诊断
-- **[[Changelog|更新日志]]** - 版本历史和新功能
+- **[[常见问题|FAQ]]** - 故障排查和解决方案
+- **[GitHub Issues](https://github.com/ThendCN/CCMage/issues)** - 问题反馈
+- **[Discussions](https://github.com/ThendCN/CCMage/discussions)** - 社区讨论
 
 ## 🚀 快速链接
 
@@ -86,11 +101,11 @@
 
 ## 💡 开始使用
 
-1. **安装** - 参见 [[Quick Start|快速开始]] 页面
+1. **安装** - 参见 [[快速开始|Quick-Start]] 页面
 2. **配置** - 设置 API Key 和项目列表
 3. **创建项目** - 使用 AI 一键创建或手动添加
 4. **开始编码** - 与 AI 协作，提高开发效率
 
 ---
 
-**需要帮助？** 查看 [[FAQ|常见问题]] 或在 [GitHub Issues](https://github.com/ThendCN/CCMage/issues) 提问。
+**需要帮助？** 查看 [[常见问题|FAQ]] 或在 [GitHub Issues](https://github.com/ThendCN/CCMage/issues) 提问。

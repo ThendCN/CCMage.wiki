@@ -581,9 +581,9 @@ app.use((req, res, next) => {
 
 ## 📚 相关文档
 
-- [[API Reference|API 参考]]
-- [[Development Guide|开发指南]]
-- [[Project Management|项目管理]]
+- [[API 参考|API-Reference]]
+- [[开发指南|Development-Guide]]
+- [[项目管理|Project-Management]]
 
 ## 🎯 未来优化
 

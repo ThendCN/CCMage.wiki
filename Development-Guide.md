@@ -521,7 +521,7 @@ git commit -m "docs: update API reference"
 
 ## 📞 获取帮助
 
-- 📖 阅读 [[Architecture|架构文档]]
+- 📖 阅读 [[架构文档|Architecture]]
 - 💬 在 [Discussions](https://github.com/ThendCN/CCMage/discussions) 讨论
 - 🐛 提交 [Issue](https://github.com/ThendCN/CCMage/issues)
 - 📧 联系维护者

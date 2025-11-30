@@ -533,6 +533,6 @@ curl -X POST http://localhost:9999/api/projects/my-app/todos \
 
 ## 📚 相关文档
 
-- [[Architecture#api-设计|API 设计原则]]
-- [[Development Guide|开发指南]]
-- [[Project Management|项目管理功能]]
+- [[API 设计原则|Architecture#🔌-api-设计]]
+- [[开发指南|Development-Guide]]
+- [[项目管理功能|Project-Management]]
